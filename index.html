@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" as="image" href="art/flap.webp"><link rel="preload" as="image" href="art/linen.webp"><title>Слова на верёвке</title>
+<link rel="icon" href="art/pin.webp"><link rel="stylesheet" href="game.css">
+<link rel="stylesheet" href="courtyard.css"><link rel="stylesheet" href="release.css"></head><body>
+<main id="yard">
+<div id="sky"></div><div id="leaves"></div><div id="life"></div>
+<header><button id="menu" aria-label="Меню"></button><div id="name"><h1></h1><span></span></div><button id="album" aria-label="Альбом"></button></header>
+<section id="cloth">
+<div class="wire"></div>
+<div id="sheet"><div class="linen"></div><i class="pin"></i><i class="pin right"></i>
+<div id="riddle"></div><div id="stitches"></div>
+<div id="message" aria-live="polite"></div></div>
+</section>
+<div id="lines"></div>
+<div id="post"></div>
+<footer><button id="undo"></button><button id="wind" hidden aria-label="Перемешать буквы" title="Перемешать буквы"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8H12A3 3 0 1 0 9 5M1 12H19A3 3 0 1 0 16 9M4 16H13A3 3 0 1 1 10 19"/></svg><span>Ветер</span></button><button id="hint"></button></footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<script src="puzzles.js"></script>
+<script src="sound.js"></script>
+<script src="store.js"></script>
+<script src="vendor/vk-bridge.min.js"></script>
+<script src="platform.js" data-host="vk"></script>
+<script src="ad-config.js"></script>
+<script src="ads.js"></script>
+<script src="visual.js"></script>
+<script src="events.js"></script>
+<script src="courtyard.js"></script>
+<script src="game.js"></script>
+</body></html>
+
